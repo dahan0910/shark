@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>상어의 먹이 탐색 A* 시뮬레이터</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🦈 상어의 먹이 탐색 A* 알고리즘 시뮬레이션</h1>
+  <p class="guide">타일을 클릭/드래그하여 암초(🪨)를 설치하고, 상어(🦈)와 먹이(🐟) 위치를 조절해 보세요.</p>
+
+  <div class="controls">
+    <button id="mode-wall" class="active">🪨 암초 배치</button>
+    <button id="mode-shark">🦈 상어 위치 변경</button>
+    <button id="mode-fish">🐟 먹이 위치 변경</button>
+    <span class="divider">|</span>
+    <button id="start-btn" class="primary">▶ 탐색 및 이동 시작</button>
+    <button id="clear-path-btn">경로만 지우기</button>
+    <button id="reset-btn">전체 초기화</button>
+  </div>
+
+  <div id="grid-container"></div>
+
+  <div class="status-bar">
+    <span>탐색한 구역(Closed): <strong id="closed-count">0</strong>칸</span> | 
+    <span>최단 이동 거리(g): <strong id="path-length">0</strong>칸</span>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
